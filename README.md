@@ -6,17 +6,49 @@ An AI-powered Fake News Detection system built using **Machine Learning and Natu
 
 Fake News Detection AI is a Python-based machine learning project that helps identify misleading news articles. It uses text processing techniques and a trained ML model to classify news content automatically.
 
+## 🎯 Key Highlights
+
+This project demonstrates an end-to-end Artificial Intelligence workflow:
+
+1. Data collection and preprocessing
+2. Natural Language Processing
+3. Machine Learning model training
+4. Model evaluation
+5. GUI application development
+6. Real-time AI prediction
+7. Automatic learning improvement
+
 ## ✨ Features
 
-- ✅ Fake News Classification
-- ✅ NLP-based Text Analysis
-- ✅ TF-IDF Text Vectorization
-- ✅ Machine Learning Prediction
-- ✅ Confidence Score Display
-- ✅ Prediction History
-- ✅ Data Visualization
-- ✅ Desktop GUI Application
-- ✅ Batch News Prediction Support
+### 📰 Fake News Detection
+- AI-based classification of news articles as Real or Fake
+- Machine Learning prediction system
+- NLP-powered text analysis
+
+### 🧠 AI & Machine Learning
+- TF-IDF text feature extraction
+- Logistic Regression model
+- Confidence score generation
+- Automatic model retraining with new data
+
+### 📊 Analytics & History
+- Automatic prediction history saving
+- Export prediction history
+- Data visualization using charts
+- Prediction statistics tracking
+
+### 🖥️ User Interface
+- Modern desktop GUI application
+- Dark Mode support
+- Easy-to-use news input system
+- Real-time prediction results
+
+### ⚡ Advanced Features
+- Batch news prediction
+- RSS news feed integration
+- Auto-save training data
+- Continuous improvement through retraining
+
 
 ## 🧠 Machine Learning Approach
 
