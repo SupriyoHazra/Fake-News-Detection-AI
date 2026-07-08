@@ -129,3 +129,17 @@ Machine Learning
 NLP
 Python Development
 AI Application Building
+
+## 📸 Screenshots
+
+### 🏠 Home Screen
+![Home Screen](screenshots/home.png)
+
+### 🔍 Fake News Prediction
+![Prediction Result](screenshots/prediction2.png)
+
+### 📝 Prediction History
+![History Saving](screenshots/history.png)
+
+### 🔄 Auto Training
+![Auto Training](screenshots/training.png)
